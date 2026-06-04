@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^4.4.5"
+    "vite": "^6.4.2"
   },
   "dependencies": {
     "@deck.gl/google-maps": "^8.9.33",
@@ -18,6 +18,6 @@
     "@loaders.gl/pmtiles": "^4.0.4",
     "@loaders.gl/zip": "^4.0.4",
     "d3": "^7.8.5",
-    "deck.gl": "^8.9.33"
+    "deck.gl": "^9.3.3"
   }
 }
